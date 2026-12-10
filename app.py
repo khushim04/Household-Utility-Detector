@@ -5,10 +5,19 @@ import re
 from pathlib import Path
 
 import pytesseract
+import shutil
 
-pytesseract.pytesseract.tesseract_cmd = (
-    r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-)
+tesseract_path = shutil.which("tesseract")
+
+if not tesseract_path:
+    windows_path = Path(
+        r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    )
+    if windows_path.exists():
+        tesseract_path = str(windows_path)
+
+if tesseract_path:
+    pytesseract.pytesseract.tesseract_cmd = tesseract_path
 
 from src.agent.workflow import run_energy_audit
 from src.analytics.consumption import (
