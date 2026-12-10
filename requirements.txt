@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+langgraph
+langchain-openai
+python-dotenv
+pytest
