@@ -266,7 +266,7 @@ Before installing the project, ensure that you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/khushim04/Household-Utility-Detector.git
 ```
 
 Navigate to the project directory:
